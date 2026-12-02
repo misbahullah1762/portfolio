@@ -1,9 +1,10 @@
 import { SKILLS } from "../data/portfolioData";
+import RevealOnScroll from "./RevealOnScroll";
 
 export default function Skills() {
   return (
     <section id="skills" className="border-b border-slate-800/80 bg-slate-900/30 py-12 sm:py-16 lg:py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <RevealOnScroll className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-400">
             02 // Core Capabilities
@@ -21,7 +22,7 @@ export default function Skills() {
           {SKILLS.map((skill) => (
             <div
               key={skill.area}
-              className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/70 p-5 transition hover:border-cyan-500/40 sm:p-6"
+              className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/70 p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-cyan-400/50 hover:shadow-[0_0_24px_rgba(34,211,238,0.14)] sm:p-6"
             >
               <div>
                 <div className="flex items-start justify-between gap-3">
@@ -46,7 +47,7 @@ export default function Skills() {
             </div>
           ))}
         </div>
-      </div>
+      </RevealOnScroll>
     </section>
   );
 }

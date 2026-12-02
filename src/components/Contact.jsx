@@ -1,4 +1,5 @@
 import { PROFILE } from "../data/portfolioData";
+import RevealOnScroll from "./RevealOnScroll";
 
 export default function Contact() {
   const hasLinkedIn = Boolean(PROFILE.linkedinUrl);
@@ -6,7 +7,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="bg-slate-900/40 py-12 sm:py-16 lg:py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <RevealOnScroll className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-400">
             06 // Connect
@@ -25,7 +26,7 @@ export default function Contact() {
             href={PROFILE.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="group rounded-2xl border border-slate-800 bg-slate-950/80 p-5 transition hover:border-cyan-500/50 sm:p-6"
+            className="group rounded-2xl border border-slate-800 bg-slate-950/80 p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-cyan-400/60 hover:shadow-[0_0_24px_rgba(34,211,238,0.18)] sm:p-6"
           >
             <span className="font-mono text-xs font-semibold text-cyan-400">GITHUB</span>
             <h3 className="mt-2 break-words text-lg font-bold text-white group-hover:text-cyan-300">
@@ -93,7 +94,7 @@ export default function Contact() {
             Built with React JS &amp; Tailwind CSS · Static front-end portfolio (no Python backend)
           </p>
         </footer>
-      </div>
+      </RevealOnScroll>
     </section>
   );
 }

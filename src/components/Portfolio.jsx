@@ -1,9 +1,10 @@
 import { PROFILE, REPO_STRUCTURE, REPORT_TEMPLATE_SECTIONS } from "../data/portfolioData";
+import RevealOnScroll from "./RevealOnScroll";
 
 export default function Portfolio() {
   return (
     <section id="portfolio" className="border-b border-slate-800/80 bg-slate-900/30 py-12 sm:py-16 lg:py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <RevealOnScroll className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-400">
             04 // GitHub Documentation
@@ -77,7 +78,7 @@ export default function Portfolio() {
             </ol>
           </div>
         </div>
-      </div>
+      </RevealOnScroll>
     </section>
   );
 }

@@ -1,10 +1,11 @@
 import profileImg from "../assets/profile.jpeg";
 import { PROFILE } from "../data/portfolioData";
+import RevealOnScroll from "./RevealOnScroll";
 
 export default function About() {
   return (
     <section id="about" className="border-b border-slate-800/80 bg-slate-950 py-12 sm:py-16 lg:py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <RevealOnScroll className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-8 sm:mb-10">
           <span className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-400">
             01 // Professional Profile
@@ -63,7 +64,7 @@ export default function About() {
             </div>
           </div>
         </div>
-      </div>
+      </RevealOnScroll>
     </section>
   );
 }
